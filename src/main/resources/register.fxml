@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane layoutX="32.0" layoutY="20.0" prefHeight="460.0" prefWidth="515.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="bank.bank_javafx_sql.RegisterController">
+    <children>
+        <AnchorPane layoutX="-32.0" layoutY="100.0" prefHeight="425.0" prefWidth="578.0" style="-fx-background-color: #65799B;">
+            <children>
+            <ChoiceBox fx:id="compte" layoutX="233.0" layoutY="290.0" prefWidth="150.0" />
+                <PasswordField fx:id="password" layoutX="234.0" layoutY="199.0" promptText="PASSWORD" />
+                <PasswordField fx:id="confirm_password" layoutX="234.0" layoutY="243.0" promptText="CONFIRM PASS" />
+                <Button fx:id="register" layoutX="235.0" layoutY="389.0" mnemonicParsing="false" onAction="#registerButtonOnAction" prefHeight="26.0" prefWidth="147.0" style="-fx-background-color: #A6BEDB;" text="Sing Up" textFill="#050e3d">
+                    <font>
+                        <Font size="13.0" />
+                    </font>
+                </Button>
+                <Button fx:id="cancel_login" layoutX="500.0" layoutY="390.0" mnemonicParsing="false" onAction="#cancelButtonOnAction" style="-fx-background-color: #A6BEDB;" text="Cancel" textFill="#050e3d" />
+            <Label fx:id="sing_up1" layoutX="20.0" layoutY="7.0" prefHeight="27.0" prefWidth="214.0" textFill="#860a0a" />
+            <Label fx:id="verif_pass" layoutX="403.0" layoutY="242.0" prefHeight="27.0" prefWidth="147.0" textFill="#860a0a" />
+            <Label fx:id="compteLabel" layoutX="153.0" layoutY="294.0" text="Compte :" textFill="WHITE" />
+            <Label layoutX="164.0" layoutY="341.0" prefHeight="20.0" prefWidth="49.0" text="Solde :" textFill="WHITE" />
+            <TextField fx:id="solde" layoutX="234.0" layoutY="338.0" promptText="Solde" />
+            <Label fx:id="verif_singUP" layoutX="14.0" layoutY="389.0" prefHeight="27.0" prefWidth="214.0" textFill="#860a0a" />
+            </children>
+        </AnchorPane>
+        <AnchorPane layoutX="-32.0" layoutY="-20.0" prefHeight="120.0" prefWidth="578.0" style="-fx-background-color: #F7AB25;">
+            <children>
+                <ImageView fx:id="ImageBView" fitHeight="107.0" fitWidth="99.0" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@bank/bank_javafx_sql/Capture d'écran 2024-11-30 122825.png" />
+                    </image>
+                </ImageView>
+                <Label layoutX="96.0" layoutY="32.0" prefHeight="35.0" prefWidth="147.0" text="User Registration" textFill="#050e3d">
+                    <font>
+                        <Font name="System Bold" size="18.0" />
+                    </font>
+                </Label>
+            </children></AnchorPane>
+        <Label layoutX="134.0" layoutY="136.0" prefHeight="20.0" prefWidth="33.0" text="Cin :" textFill="WHITE">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+        <TextField fx:id="cin" layoutX="201.0" layoutY="133.0" promptText="CIN" />
+        <TextField fx:id="nom" layoutX="201.0" layoutY="174.0" promptText="NOM" />
+        <TextField fx:id="prenom" layoutX="201.0" layoutY="216.0" promptText="PRENOM" />
+        <TextField fx:id="numero_de_telephone" layoutX="201.0" layoutY="258.0" promptText="N° TELEPHNE" />
+        <Label layoutX="135.0" layoutY="178.0" text="Nom :" textFill="WHITE" />
+        <Label layoutX="121.0" layoutY="220.0" text="Prénom :" textFill="WHITE" />
+        <Label layoutX="42.0" layoutY="262.0" text="Numéro De Téléphone :" textFill="WHITE" />
+        <Label layoutX="92.0" layoutY="304.0" text="Mot De Pass  :" textFill="WHITE" />
+        <Label layoutX="39.0" layoutY="343.0" text="Confirmer Mot De Pass :" textFill="WHITE" />
+    </children>
+</AnchorPane>

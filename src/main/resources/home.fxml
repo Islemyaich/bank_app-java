@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="426.0" prefWidth="446.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="bank.bank_javafx_sql.Home">
+   <children>
+      <AnchorPane prefHeight="99.0" prefWidth="543.0" style="-fx-background-color: #F7AB25;">
+         <children>
+            <ImageView fx:id="ImageView" fitHeight="53.0" fitWidth="102.0" layoutY="25.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@bank/bank_javafx_sql/img.png" />
+               </image>
+            </ImageView>
+            <Label layoutX="25.0" layoutY="50.0" prefHeight="35.0" prefWidth="60.0" text="Home" textFill="#050e3d">
+               <font>
+                  <Font name="System Bold Italic" size="18.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+      <AnchorPane layoutY="96.0" prefHeight="330.0" prefWidth="543.0" style="-fx-background-color: #65799B;">
+         <children>
+            <TableView fx:id="accountTable1" layoutY="-2.0" prefHeight="136.0" prefWidth="543.0" style="-fx-background-color: #65799B;">
+              <columns>
+                <TableColumn fx:id="cinColumn" prefWidth="114.4000244140625" text="cin" />
+                  <TableColumn fx:id="nomColumn" prefWidth="119.20001220703125" text="nom" />
+                  <TableColumn fx:id="prenomColumn" prefWidth="124.0" text="prenom" />
+                  <TableColumn fx:id="telephoneColumn" prefWidth="184.0" text="telephone" />
+              </columns>
+            </TableView>
+            <Button fx:id="add" layoutX="6.0" layoutY="286.0" mnemonicParsing="false" onAction="#AddButtonOnAction" style="-fx-background-color: #d9bf67;" text="Add client" textFill="#050e3d">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Button>
+            <Button fx:id="remove" layoutX="251.0" layoutY="286.0" mnemonicParsing="false" onAction="#RemoveButtonOnAction" style="-fx-background-color: #d9bf67;" text="Remove client" textFill="#050e3d">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Button>
+            <Button fx:id="comptes" layoutX="100.0" layoutY="286.0" mnemonicParsing="false" onAction="#AfficheButtonOnAction" style="-fx-background-color: #d9bf67;" text="Accounts of clients" textFill="#050e3d">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Button>
+            <Button fx:id="cancel" layoutX="468.0" layoutY="286.0" mnemonicParsing="false" onAction="#cancelButtonOnAction" style="-fx-background-color: #d9bf67;" text="cancel" textFill="#050e3d">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Button>
+            <TableView fx:id="accountTable2" layoutY="136.0" prefHeight="142.0" prefWidth="543.0" style="-fx-background-color: #65799B;">
+               <columns>
+                  <TableColumn fx:id="idColumn" prefWidth="56.79998779296875" text="id" />
+                  <TableColumn fx:id="soldeColumn" prefWidth="94.39996337890625" text="solde" />
+                  <TableColumn fx:id="dateColumn" prefWidth="104.800048828125" text="date_ouverture" />
+                  <TableColumn fx:id="typeColumn" prefWidth="84.800048828125" text="type_compte" />
+                  <TableColumn fx:id="decouvertColumn" prefWidth="68.0" text="découvert" />
+                  <TableColumn fx:id="taux_interetColumn" prefWidth="80.79998779296875" text="taux_interet" />
+                  <TableColumn fx:id="pinColumn" prefWidth="51.199951171875" text="pin" />
+               </columns>
+            </TableView>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>
